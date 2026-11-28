@@ -24,4 +24,4 @@ AIは論点、選択肢、異論、判断材料を整理して提案します。
 
 人格設定と実行権限は分離します。担当名やキャラクターの発言だけでシステム操作を許可したことにはなりません。具体的な権限や承認の仕組みは未確定です。
 
-共通の価値観は[vision.md](vision.md)、未決事項は[open-questions.md](open-questions.md)を参照してください。
+共通の価値観は[vision.md](../philosophy/vision.md)、未決事項は[open-questions.md](../open-questions.md)を参照してください。

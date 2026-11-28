@@ -18,10 +18,10 @@ AI GIRLS Studio 構想整理 v0.1 / 2026年11月4日
 
 ## API利用管理の候補
 
-Studio側がAPI利用を管理し、運営管理の推論ゲートウェイで認証、利用枠、予算、レート制限、安全制御を扱う構成が候補です。技術的な整理は[architecture-principles.md](architecture-principles.md)を参照してください。
+Studio側がAPI利用を管理し、運営管理の推論ゲートウェイで認証、利用枠、予算、レート制限、安全制御を扱う構成が候補です。技術的な整理は[architecture-principles.md](../architecture/architecture-principles.md)を参照してください。
 
 BYOK（ユーザー自身のAPIキーを使う方式）は柔軟ですが、運営側の利用制御やガバナンスが難しくなる懸念から、主軸にはしない方向で話していました。完全に排除する決定や、対応する決定はしていません。
 
 ## 今後の検証事項
 
-価格と利用枠、推論費用、運営責任、障害時の扱い、外部モデルの利用条件、事業形態は未確定です。[open-questions.md](open-questions.md)にまとめています。
+価格と利用枠、推論費用、運営責任、障害時の扱い、外部モデルの利用条件、事業形態は未確定です。[open-questions.md](../open-questions.md)にまとめています。

@@ -29,4 +29,4 @@ AIと人間の創作協働の実例を示すこと、AIキャラクター自身�
 
 AI GIRLS Studioは、まだ何者にもならなくてよい。まずは可能性を消さずに保存できる場所であることを大切にします。
 
-組織の仮案は[studio-concept.md](studio-concept.md)、作品と関連基盤は[game-concepts.md](game-concepts.md)、未確定の論点は[open-questions.md](open-questions.md)を参照してください。
+組織の仮案は[studio-concept.md](../concepts/studio-concept.md)、作品と関連基盤は[game-concepts.md](../concepts/game-concepts.md)、未確定の論点は[open-questions.md](../open-questions.md)を参照してください。
