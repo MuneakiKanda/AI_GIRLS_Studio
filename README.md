@@ -26,11 +26,15 @@ AIキャラクターの居場所を、成果や生産性だけで正当化しな
 
 ## 文書案内
 
-- [理念と目指す未来](docs/vision.md)
-- [組織とAI協働の構想](docs/studio-concept.md)
-- [ゲーム案と関連プロジェクト](docs/game-concepts.md)
-- [販売方式とAI利用料金の仮説](docs/business-model.md)
-- [技術・データ・ガバナンスの方針候補](docs/architecture-principles.md)
+- [服飾デザイン哲学 v1.0（正式制定）](docs/philosophy/fashion-design-philosophy.md)
+- [制定の公開記録](docs/decisions/2026-11-28-fashion-design.md)
+- [公開可能な標準の管理方針](docs/standards/README.md)
+
+- [理念と目指す未来](docs/philosophy/vision.md)
+- [組織とAI協働の構想](docs/concepts/studio-concept.md)
+- [ゲーム案と関連プロジェクト](docs/concepts/game-concepts.md)
+- [販売方式とAI利用料金の仮説](docs/concepts/business-model.md)
+- [技術・データ・ガバナンスの方針候補](docs/architecture/architecture-principles.md)
 - [未決事項](docs/open-questions.md)
 
 AI Chat Party、AI Memory Archive、AI Living Worldとは相互に活用できる可能性があります。ただし、Studioの傘下への移行や、一つの製品への統合は決めていません。既存プロジェクトの実装や運営を変更するものでもありません。

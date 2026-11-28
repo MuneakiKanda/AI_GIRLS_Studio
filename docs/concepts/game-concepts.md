@@ -23,4 +23,4 @@ AI GIRLS Studio 構想整理 v0.1 / 2026年11月4日
 
 これらを将来相互に活用できる可能性はあります。ただし、Studioの傘下に移すことや、必ず一つの製品へ統合することは決めていません。本書は各プロジェクトの実装状況を保証せず、既存の担当や計画を変更しません。
 
-プレイヤー不在時にAIが行動・会話するか、その自律性や費用上限をどう扱うかも未決定です。販売の仮説は[business-model.md](business-model.md)、検討課題は[open-questions.md](open-questions.md)に記録します。
+プレイヤー不在時にAIが行動・会話するか、その自律性や費用上限をどう扱うかも未決定です。販売の仮説は[business-model.md](business-model.md)、検討課題は[open-questions.md](../open-questions.md)に記録します。
